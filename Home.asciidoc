@@ -4,6 +4,4 @@ https://cristie.github.io/vsts-agent/[404 File not found]
 
 https://developer.microsoft.com/en-us/windows[Cristie on Windows Dev Center]
 
-https://developer.microsoft.com/en-us/store/register[Microsoft developer program]
-
 Copyright(c) Christine Sindelar. All Rights Reserved.
