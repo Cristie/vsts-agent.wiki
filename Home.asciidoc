@@ -1,3 +1,8 @@
 Welcome to the https://github.com/Cristie/vsts-agent[vsts-agent] Wiki.
 
 https://cristie.github.io/vsts-agent/[404 File not found]
+
+https://developer.microsoft.com/en-us/store/register[Microsoft developer program]
+
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
